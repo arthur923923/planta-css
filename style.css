@@ -1,0 +1,91 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+.container{
+    display: grid;/*ativa o grud o displai das grade*/
+    height: 100vh;/*altura da tela de acordo com o vg*/
+    grid-template-columns: 1.5fr 1fr 0.5fr 0.7fr 1fr;/*tmanho da larfura da caixa*/
+
+    /*desenhando nosso mapa*/
+    grid-template-areas: 
+    "laje esp esp cozinha cozinha"
+    "laje esp esp sala sala"
+    "garagem banheiro quarto1 quarto1 quarto2"
+    ;
+    gap: 10px;
+}
+.item1{
+    grid-area: laje;
+    background-color: rgb(182, 182, 182);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+}
+.item2{
+    grid-area: esp;
+    background-color: rgb(61, 48, 24);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+}
+.item3{
+    grid-area: cozinha;
+    background-color: 
+    
+    
+    
+    
+    
+    
+    rgb(224, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+    border: solid 3px rgb(202, 202, 202);
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnEyrX2bax-Q-MR11E_wIlATz3LNOikmsofQ&s);
+}
+.item4{
+    grid-area: sala;
+    background-color: rgb(63, 52, 52);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+}
+.item5{
+    grid-area: garagem;
+    background-color: rgb(26, 13, 13);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+}
+.item6{
+    grid-area: banheiro;
+    background-color: rgb(116, 105, 105);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+}
+.item7{
+    grid-area: quarto1;
+    background-color: rgb(116, 112, 112);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+}
+.item8{
+    grid-area: quarto2;
+    background-color: rgb(172, 144, 144);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+}
